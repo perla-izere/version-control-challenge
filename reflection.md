@@ -1,0 +1,5 @@
+Version control is a system that helps track changes made to files over time. In this task, I learned how Git and GitHub work together to manage projects and support collaboration. I also learned how to create a repository, make commits, and use branches to organize different parts of a project.
+
+The most difficult step for me was understanding how branches and merging work, especially when switching between main and feature branches. However, after practicing, it became clearer how each step fits into the workflow.
+
+Branches and pull requests are useful because they allow developers to work on new features without affecting the main project. They also make it easier to review changes before adding them. Overall, this task helped me understand how real developers manage projects in a structured and professional way.
